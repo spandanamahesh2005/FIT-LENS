@@ -19,23 +19,23 @@ FitLens is a body measurement system that extracts physical dimensions from stan
 
 ### Landing Page — Choose Input Method
 
-![Landing Page](assets/screenshots/landing-page.png)
+![Landing Page](FitLens-dev2/assets/screenshots/landing-page.png)
 
 ### Upload Flow — Front & Side View Capture
 
-![Upload Flow](assets/screenshots/upload-flow.png)
+![Upload Flow](FitLens-dev2/assets/screenshots/upload-flow.png)
 
 ### Detection Method Selection
 
-![Detection Method](assets/screenshots/detection-method.png)
+![Detection Method](FitLens-dev2/assets/screenshots/detection-method.png)
 
 ### Landmark Detection — Front View
 
-![Landmark Detection - Front View](assets/screenshots/landmark-front.png)
+![Landmark Detection - Front View](FitLens-dev2/assets/screenshots/landmark-front.png)
 
 ### Landmark Detection — Side View
 
-![Landmark Detection - Side View](assets/screenshots/landmark-side.png)
+![Landmark Detection - Side View](FitLens-dev2/assets/screenshots/landmark-side.png)
 
 ---
 
